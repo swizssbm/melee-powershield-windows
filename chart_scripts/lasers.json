@@ -1,0 +1,286 @@
+{
+ "rows": [
+  {
+   "laser_id": 1,
+   "height": 20.7527,
+   "height_type": "Very high",
+   "height_type_order": 5
+  },
+  {
+   "laser_id": 2,
+   "height": 20.4427,
+   "height_type": "Very high",
+   "height_type_order": 5
+  },
+  {
+   "laser_id": 3,
+   "height": 19.9627,
+   "height_type": "Very high",
+   "height_type_order": 5
+  },
+  {
+   "laser_id": 4,
+   "height": 19.3127,
+   "height_type": "Very high",
+   "height_type_order": 5
+  },
+  {
+   "laser_id": 5,
+   "height": 18.8527,
+   "height_type": "Very high",
+   "height_type_order": 5
+  },
+  {
+   "laser_id": 6,
+   "height": 18.4927,
+   "height_type": "Very high",
+   "height_type_order": 5
+  },
+  {
+   "laser_id": 7,
+   "height": 17.5027,
+   "height_type": "High",
+   "height_type_order": 4
+  },
+  {
+   "laser_id": 8,
+   "height": 17.2527,
+   "height_type": "High",
+   "height_type_order": 4
+  },
+  {
+   "laser_id": 9,
+   "height": 16.9427,
+   "height_type": "High",
+   "height_type_order": 4
+  },
+  {
+   "laser_id": 10,
+   "height": 16.4627,
+   "height_type": "High",
+   "height_type_order": 4
+  },
+  {
+   "laser_id": 11,
+   "height": 16.3427,
+   "height_type": "High",
+   "height_type_order": 4
+  },
+  {
+   "laser_id": 12,
+   "height": 15.8127,
+   "height_type": "High",
+   "height_type_order": 4
+  },
+  {
+   "laser_id": 13,
+   "height": 15.0127,
+   "height_type": "High",
+   "height_type_order": 4
+  },
+  {
+   "laser_id": 14,
+   "height": 14.9927,
+   "height_type": "High",
+   "height_type_order": 4
+  },
+  {
+   "laser_id": 15,
+   "height": 14.0027,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 16,
+   "height": 13.7527,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 17,
+   "height": 13.5127,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 18,
+   "height": 13.4427,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 19,
+   "height": 12.9627,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 20,
+   "height": 12.8427,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 21,
+   "height": 12.3127,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 22,
+   "height": 11.8427,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 23,
+   "height": 11.5127,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 24,
+   "height": 11.4927,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 25,
+   "height": 10.5027,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 26,
+   "height": 10.2527,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 27,
+   "height": 10.0127,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 28,
+   "height": 10.0027,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 29,
+   "height": 9.9427,
+   "height_type": "Mid",
+   "height_type_order": 3
+  },
+  {
+   "laser_id": 30,
+   "height": 9.4627,
+   "height_type": "Low",
+   "height_type_order": 2
+  },
+  {
+   "laser_id": 31,
+   "height": 9.3427,
+   "height_type": "Low",
+   "height_type_order": 2
+  },
+  {
+   "laser_id": 32,
+   "height": 8.8127,
+   "height_type": "Low",
+   "height_type_order": 2
+  },
+  {
+   "laser_id": 33,
+   "height": 8.3427,
+   "height_type": "Low",
+   "height_type_order": 2
+  },
+  {
+   "laser_id": 34,
+   "height": 8.0127,
+   "height_type": "Low",
+   "height_type_order": 2
+  },
+  {
+   "laser_id": 35,
+   "height": 7.9927,
+   "height_type": "Low",
+   "height_type_order": 2
+  },
+  {
+   "laser_id": 36,
+   "height": 7.0027,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 37,
+   "height": 6.7527,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 38,
+   "height": 6.5127,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 39,
+   "height": 6.5027,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 40,
+   "height": 6.4427,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 41,
+   "height": 5.9627,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 42,
+   "height": 5.8427,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 43,
+   "height": 5.8127,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 44,
+   "height": 5.3127,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 45,
+   "height": 4.8427,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 46,
+   "height": 4.5127,
+   "height_type": "Very low",
+   "height_type_order": 1
+  },
+  {
+   "laser_id": 47,
+   "height": 4.4927,
+   "height_type": "Very low",
+   "height_type_order": 1
+  }
+ ]
+}
