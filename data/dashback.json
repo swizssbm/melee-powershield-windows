@@ -1,0 +1,404 @@
+{
+  "version": 2,
+  "walk_to_x": 0.0,
+  "distance_asked": 25.0,
+  "distance_used": 25.0,
+  "lightshield_check_rounds": [
+    {
+      "distance": 25.0,
+      "touched": []
+    }
+  ],
+  "characters": {
+    "Bowser": {
+      "walk_frames": 107,
+      "x": -0.242,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.117,
+      "dash_input_offset": 3
+    },
+    "Captain Falcon": {
+      "walk_frames": 73,
+      "x": -0.37,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 4,
+      "distance_at_dash_frame1": 29.989,
+      "dash_input_offset": 2
+    },
+    "Donkey Kong": {
+      "walk_frames": 56,
+      "x": 0.033,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.391,
+      "dash_input_offset": 3
+    },
+    "Dr. Mario": {
+      "walk_frames": 60,
+      "x": -0.258,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.101,
+      "dash_input_offset": 3
+    },
+    "Falco": {
+      "walk_frames": 33,
+      "x": -0.62,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 4,
+      "distance_at_dash_frame1": 29.739,
+      "dash_input_offset": 2
+    },
+    "Fox": {
+      "walk_frames": 15,
+      "x": 0.28,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.639,
+      "dash_input_offset": 3
+    },
+    "Ganondorf": {
+      "walk_frames": 97,
+      "x": -0.232,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.126,
+      "dash_input_offset": 3
+    },
+    "Ice Climbers": {
+      "walk_frames": 57,
+      "x": 0.094,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.453,
+      "dash_input_offset": 3
+    },
+    "Jigglypuff": {
+      "walk_frames": 85,
+      "x": -0.105,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.254,
+      "dash_input_offset": 3
+    },
+    "Kirby": {
+      "walk_frames": 74,
+      "x": 0.198,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.557,
+      "dash_input_offset": 3
+    },
+    "Link": {
+      "walk_frames": 55,
+      "x": 0.405,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.764,
+      "dash_input_offset": 3
+    },
+    "Luigi": {
+      "walk_frames": 50,
+      "x": -0.466,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 4,
+      "distance_at_dash_frame1": 29.893,
+      "dash_input_offset": 2
+    },
+    "Mario": {
+      "walk_frames": 60,
+      "x": -0.263,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.096,
+      "dash_input_offset": 3
+    },
+    "Marth": {
+      "walk_frames": 50,
+      "x": 0.364,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.723,
+      "dash_input_offset": 3
+    },
+    "Mewtwo": {
+      "walk_frames": 56,
+      "x": -0.23,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.129,
+      "dash_input_offset": 3
+    },
+    "Mr. Game & Watch": {
+      "walk_frames": 58,
+      "x": -0.098,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.261,
+      "dash_input_offset": 3
+    },
+    "Ness": {
+      "walk_frames": 75,
+      "x": 0.221,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.58,
+      "dash_input_offset": 3
+    },
+    "Peach": {
+      "walk_frames": 75,
+      "x": 0.167,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.526,
+      "dash_input_offset": 3
+    },
+    "Pichu": {
+      "walk_frames": 29,
+      "x": -0.38,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 4,
+      "distance_at_dash_frame1": 29.979,
+      "dash_input_offset": 2
+    },
+    "Pikachu": {
+      "walk_frames": 53,
+      "x": -0.087,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.272,
+      "dash_input_offset": 3
+    },
+    "Roy": {
+      "walk_frames": 59,
+      "x": -0.521,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 4,
+      "distance_at_dash_frame1": 29.838,
+      "dash_input_offset": 2
+    },
+    "Samus": {
+      "walk_frames": 63,
+      "x": -0.472,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 4,
+      "distance_at_dash_frame1": 29.887,
+      "dash_input_offset": 2
+    },
+    "Sheik": {
+      "walk_frames": 52,
+      "x": 0.01,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.369,
+      "dash_input_offset": 3
+    },
+    "Yoshi": {
+      "walk_frames": 54,
+      "x": -0.097,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": false,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.262,
+      "dash_input_offset": 3
+    },
+    "Young Link": {
+      "walk_frames": 53,
+      "x": -0.05,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.309,
+      "dash_input_offset": 3
+    },
+    "Zelda": {
+      "walk_frames": 92,
+      "x": -0.305,
+      "turn_lag": 1,
+      "turn_states": [
+        "Turn",
+        "Dash"
+      ],
+      "can_shield_on_dash_frame_1": true,
+      "laser_x1": -45.359,
+      "laser_vx": 5.0,
+      "dash_frame1_laser_frame": 5,
+      "distance_at_dash_frame1": 25.054,
+      "dash_input_offset": 3
+    }
+  }
+}
