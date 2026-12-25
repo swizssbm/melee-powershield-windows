@@ -1,6 +1,6 @@
 # Powershield windows against Falco's short-hop lasers
 
-> **This project was coded entirely with Claude**, Anthropic's AI model, using Claude Code. That covers the test script, the chart scripts, the charts and this README. A person came up with the project, decided what to test, set up the matches and ran the tests in Dolphin.
+> **This project was coded entirely with Claude**, Anthropic's AI model, using Claude Code. That covers the test script, the chart scripts, the charts, the PDF report and this README. A person came up with the project, decided what to test, set up the matches and ran the tests in Dolphin.
 
 Every frame on which a powershield works against a Falco short-hop laser in Super Smash Bros. Melee (NTSC 1.02), measured inside the real game: 25 characters, 4 postures, 4 techniques and all 47 laser heights. That makes 18,800 windows, from about 220,000 logged presses.
 
@@ -12,6 +12,8 @@ Every frame on which a powershield works against a Falco short-hop laser in Supe
 | **DPS** (digital): R pressed all the way | 1.35 frames | 55% |
 | **ADT 94**: light press at analog 94, full press on the next frame | 1.16 frames | 73% |
 | **ADT 49**: light press at analog 49, full press on the next frame | 1.12 frames | 82% |
+
+For the full write-up, read the [65-page report (PDF, 17 MB)](powershield-report.pdf): the main findings, every chart, and every character's windows laser by laser.
 
 Want to try a press yourself, or check your own replays? See the [powershield simulator](https://swizssbm.github.io/melee-powershield-simulator/) and its [code](https://github.com/swizssbm/melee-powershield-simulator).
 
@@ -26,6 +28,7 @@ Want to try a press yourself, or check your own replays? See the [powershield si
 | `data/trials_*.csv` | every press the run tried and what happened (two files, split by character) |
 | `data/dashback.json`, `data/calib.json` | the dash-back timing for each character, and the trigger settings that read as 49 and 94 |
 | `data/dashes_timed_to_the_jump.zip` | simulator results behind chart 27 (not from the Dolphin run, see below) |
+| [`powershield-report.pdf`](powershield-report.pdf) | the full report: findings, how it was measured, all the charts, and a page of windows for each character |
 | `charts/` | 37 charts, all drawn from the corrected results |
 | `chart_scripts/` | the Python scripts that draw them |
 
@@ -166,6 +169,6 @@ The other files in the folder are shared code, the list of laser heights and the
 
 ## License
 
-[MIT-0](LICENSE): use, change and share the scripts, data and charts however you like, no credit needed. The one exception is the Inter font in `chart_scripts/fonts`, which has its own free license, the [SIL Open Font License 1.1](https://openfontlicense.org).
+[MIT-0](LICENSE): use, change and share the scripts, data, charts and report however you like, no credit needed. The one exception is the Inter font in `chart_scripts/fonts`, which has its own free license, the [SIL Open Font License 1.1](https://openfontlicense.org).
 
 Not affiliated with Nintendo or HAL Laboratory.
