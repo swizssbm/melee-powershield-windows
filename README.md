@@ -1,6 +1,6 @@
 # Powershield windows against Falco's short-hop lasers
 
-> **This project was coded entirely with Claude**, Anthropic's AI model, using Claude Code. That covers the test script, the charts and this README. A person came up with the project, decided what to test, set up the matches and ran the tests in Dolphin.
+> **This project was coded entirely with Claude**, Anthropic's AI model, using Claude Code. That covers the test script, the chart scripts, the charts and this README. A person came up with the project, decided what to test, set up the matches and ran the tests in Dolphin.
 
 Every frame on which a powershield works against a Falco short-hop laser in Super Smash Bros. Melee (NTSC 1.02), measured inside the real game: 25 characters, 4 postures, 4 techniques and all 47 laser heights. That makes 18,800 windows, from about 220,000 logged presses.
 
@@ -27,6 +27,7 @@ Want to try a press yourself, or check your own replays? See the [powershield si
 | `data/dashback.json`, `data/calib.json` | the dash-back timing for each character, and the trigger settings that read as 49 and 94 |
 | `data/dashes_timed_to_the_jump.zip` | simulator results behind chart 27 (not from the Dolphin run, see below) |
 | `charts/` | 37 charts, all drawn from the corrected results |
+| `chart_scripts/` | the Python scripts that draw them |
 
 There are no game files here. The script needs your own copy of Melee, and you make your own savestates with it.
 
@@ -144,8 +145,27 @@ Height types: very low 4.49 to 7.00, low 7.99 to 9.46, mid 9.94 to 14.00, high 1
 
 **Chart 27 is different.** The Dolphin run timed every dash to the laser, so dashes timed to Falco's jump come from the simulator instead. Its plans were then played in the real game: all 3,381 attempts came out as simulated.
 
+## Redraw the charts
+
+You need Python with `numpy` and `matplotlib`. From this folder, run:
+
+```
+python chart_scripts/draw_all.py
+```
+
+It takes about a minute and writes all 37 charts to `charts/`. To save them somewhere else, set `PS_OUT` to that folder. To see what the charts looked like before the corrections, set `PS_RESULTS` to `original` (chart 27 always uses the simulator's results for the dashes).
+
+| Script | Draws |
+|---|---|
+| `snapshot_images.py` | snap1 to snap10 |
+| `jump_images.py` | 1 to 25 |
+| `jump_hitters.py` | 26 |
+| `jump_dash_sim.py` | 27 |
+
+The other files in the folder are shared code, the list of laser heights and the font.
+
 ## License
 
-[MIT-0](LICENSE): use, change and share the script, data and charts however you like, no credit needed.
+[MIT-0](LICENSE): use, change and share the scripts, data and charts however you like, no credit needed. The one exception is the Inter font in `chart_scripts/fonts`, which has its own free license, the [SIL Open Font License 1.1](https://openfontlicense.org).
 
 Not affiliated with Nintendo or HAL Laboratory.
