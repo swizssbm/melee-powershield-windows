@@ -17,6 +17,8 @@ For the full write-up, read the [65-page report (PDF, 17 MB)](powershield-report
 
 Want to try a press yourself, or check your own replays? See the [powershield simulator](https://swizssbm.github.io/melee-powershield-simulator/) and its [code](https://github.com/swizssbm/melee-powershield-simulator).
 
+Looking for other projectiles, or how often this comes up in real matches? See the [simulation page](https://swizssbm.github.io/melee-powershield-data/), the [real replays page](https://swizssbm.github.io/melee-powershield-data/matches.html) and their [code and data](https://github.com/swizssbm/melee-powershield-data).
+
 ## What's here
 
 | File | What it is |
